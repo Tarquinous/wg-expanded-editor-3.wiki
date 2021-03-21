@@ -1,0 +1,1 @@
+A list of documented sound file references for the event `UI: Dialogue (with shout)`
