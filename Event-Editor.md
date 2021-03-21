@@ -65,3 +65,5 @@ Because custom stages cannot award stars without the use of mods, this is unlike
 ### Units
 
 ### Dialogue Portraits
+
+### Location Highlight
