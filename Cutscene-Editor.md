@@ -17,6 +17,8 @@ Weather is a visual effect played over a cutscene, to give it weather animations
 # Ambience
 Ambience is background sounds intended for atmospheric effect about the environment and weather.
 
+# Music
+
 # Sound Effects (SFX)
 Sound effects are used to provide audio cues within cutscenes.
 
