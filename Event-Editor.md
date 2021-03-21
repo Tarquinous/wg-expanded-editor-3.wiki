@@ -9,6 +9,8 @@ As far as is known, you can only use sound files associated to the speaking char
 
 If a sound file reference is invalid, it will simply produce no sound.
 
+You can find a list of all sound references used here on the [[Sound files page|Sound files]]
+
 ### Dev: Set Match Seed
 This sets the seed for a match, pre-determining the RNG so long as actions taken are identical.
 
