@@ -1,6 +1,6 @@
 * [Troubleshooting and Problems](#troubleshooting-and-problems)
   * [Does disabling the mod remove any of my work?](#does-disabling-the-mod-remove-any-of-my-work)
-  * [My "Ambience" settings dropdown is empty](#my-"ambience"-settings-dropdown-is-empty)
+  * [My "Ambience" settings dropdown is empty](#my-ambience-settings-dropdown-is-empty)
   * [I got a crash from my map](#i-got-a-crash-from-my-map)
 
 
