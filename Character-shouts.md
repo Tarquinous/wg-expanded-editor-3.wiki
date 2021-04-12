@@ -1193,6 +1193,7 @@ All generic commanders can utilise shouts for the Cavalry class, comprised entir
 * Villager
 
 The shouts include:
+
       soldier_shout1
       soldier_shout2
       soldier_shout3
