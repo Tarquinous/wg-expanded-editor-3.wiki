@@ -625,560 +625,560 @@ If you want to use Mercia, and have her shout "Healing aura!" with her dialogue 
       ragna_youregonnaneedstitches
       ragna_drowning
 ## Wulfar
-      wulfar_agreed: wulfar/wulfarShoutAgreed
-      wulfar_aye1: wulfar/wulfarShoutAye1
-      wulfar_aye2: wulfar/wulfarShoutAye2
-      wulfar_beoffwithyou: wulfar/wulfarShoutBeOffWithYou
-      wulfar_boilyourhead: wulfar/wulfarShoutBoilYourHead
-      wulfar_bumsoutthewindow: wulfar/wulfarShoutBumsOutTheWindow
-      wulfar_didyouthreaten: wulfar/wulfarShoutDidYouThreaten
-      wulfar_dontdosomething: wulfar/wulfarShoutDontDoSomething
-      wulfar_followme: wulfar/wulfarShoutFollowMe
-      wulfar_formalcomplaint: wulfar/wulfarShoutFormalComplaint
-      wulfar_gonnaneedawagon: wulfar/wulfarShoutGonnaNeedAWagon
-      wulfar_goodlucklanding: wulfar/wulfarShoutGoodLuckLanding
-      wulfar_hammertime: wulfar/wulfarShoutHammerTime
-      wulfar_hello: wulfar/wulfarShoutHello
-      wulfar_hereicome: wulfar/wulfarShoutHereICome
-      wulfar_herestheplan: wulfar/wulfarShoutHeresThePlan
-      wulfar_hmm: wulfar/wulfarShoutHmm
-      wulfar_hmmlong: wulfar/wulfarShoutHmmLong
-      wulfar_hmph: wulfar/wulfarShoutHmph
-      wulfar_howcouldyou: wulfar/wulfarShoutHowCouldYou
-      wulfar_huh: wulfar/wulfarShoutHuh
-      wulfar_icannotfall: wulfar/wulfarShoutICannotFall
-      wulfar_illwallopyourhead: wulfar/wulfarShoutIllWallopYourHead
-      wulfar_introduction: wulfar/wulfarShoutIntroduction
-      wulfar_introductionfull: wulfar/wulfarShoutIntroductionFull
-      wulfar_itsdone: wulfar/wulfarShoutItsDone
-      wulfar_keepthehead: wulfar/wulfarShoutKeepTheHead
-      wulfar_laugh1: wulfar/wulfarShoutLaugh1
-      wulfar_laugh2: wulfar/wulfarShoutLaugh2
-      wulfar_letmehandlethis: wulfar/wulfarShoutLetMeHandleThis
-      wulfar_no: wulfar/wulfarShoutNo
-      wulfar_nodesperate: wulfar/wulfarShoutNoDesperate
-      wulfar_offyougo: wulfar/wulfarShoutOffYouGo
-      wulfar_oops: wulfar/wulfarShoutOops
-      wulfar_readyforawallop: wulfar/wulfarShoutReadyForAWallop
-      wulfar_shh: wulfar/wulfarShoutShh
-      wulfar_sigh: wulfar/wulfarShoutSigh
-      wulfar_takeahammering: wulfar/wulfarShoutTakeAHammering
-      wulfar_thankyou: wulfar/wulfarShoutThankYou
-      wulfar_thatsright: wulfar/wulfarShoutThatsRight
-      wulfar_thatsyoudone: wulfar/wulfarShoutThatsYouDone
-      wulfar_theclancoulddo: wulfar/wulfarShoutTheClanCouldDo
-      wulfar_theyllnevertake: wulfar/wulfarShoutTheyllNeverTake
-      wulfar_thismightbeasqueeze: wulfar/wulfarShoutThisMightBeASqueeze
-      wulfar_thismighthurtabit: wulfar/wulfarShoutThisMightHurtABit
-      wulfar_thiswillhurtmore: wulfar/wulfarShoutThisWillHurtMore
-      wulfar_trustyourself: wulfar/wulfarShoutTrustYourself
-      wulfar_tryandland: wulfar/wulfarShoutTryAndLand
-      wulfar_uh: wulfar/wulfarShoutUh
-      wulfar_upforthetask: wulfar/wulfarShoutUpForTheTask
-      wulfar_what: wulfar/wulfarShoutWhat
-      wulfar_youdidntthink: wulfar/wulfarShoutYouDidntThink
-      wulfar_youdidwell: wulfar/wulfarShoutYouDidWell
-      wulfar_youdumpling: wulfar/wulfarShoutYouDumpling
-      wulfar_yourebeaten: wulfar/wulfarShoutYoureBeaten
-      wulfar_youreoffyourhead: wulfar/wulfarShoutYoureOffYourHead
-      wulfar_youvebittenoff: wulfar/wulfarShoutYouveBittenOff
-      wulfar_youvemadeamistake: wulfar/wulfarShoutYouveMadeAMistake
-      wulfar_attack1: wulfar/wulfarShoutAttack1
-      wulfar_attack2: wulfar/wulfarShoutAttack2
-      wulfar_attack3: wulfar/wulfarShoutAttack3
-      wulfar_attack4: wulfar/wulfarShoutAttack4
-      wulfar_attack5: wulfar/wulfarShoutAttack5
-      wulfar_attack6: wulfar/wulfarShoutAttack6
-      wulfar_hit1: wulfar/wulfarShoutHit1
-      wulfar_hit2: wulfar/wulfarShoutHit2
-      wulfar_hit3: wulfar/wulfarShoutHit3
-      wulfar_hit4: wulfar/wulfarShoutHit4
-      wulfar_caesar: wulfar/wulfarShoutCaesar
-      wulfar_commanderryota: wulfar/wulfarShoutCommanderRyota
-      wulfar_dog: wulfar/wulfarShoutDog
-      wulfar_empresstenri: wulfar/wulfarShoutEmpressTenri
-      wulfar_enid: wulfar/wulfarShoutEnid
-      wulfar_errol: wulfar/wulfarShoutErrol
-      wulfar_errolorla: wulfar/wulfarShoutErrolOrla
-      wulfar_felllord: wulfar/wulfarShoutFellLord
-      wulfar_floran: wulfar/wulfarShoutFloran
-      wulfar_greenfinger: wulfar/wulfarShoutGreenfinger
-      wulfar_koji: wulfar/wulfarShoutKoji
-      wulfar_lordemeric: wulfar/wulfarShoutLordEmeric
-      wulfar_nuru: wulfar/wulfarShoutNuru
-      wulfar_orla: wulfar/wulfarShoutOrla
-      wulfar_queenmercia: wulfar/wulfarShoutQueenMercia
-      wulfar_ragna: wulfar/wulfarShoutRagna
-      wulfar_sedge: wulfar/wulfarShoutSedge
-      wulfar_sigrid: wulfar/wulfarShoutSigrid
-      wulfar_vampire: wulfar/wulfarShoutVampire
-      wulfar_vesper1: wulfar/wulfarShoutVesper1
-      wulfar_vesper2: wulfar/wulfarShoutVesper2
+      wulfar_agreed
+      wulfar_aye1
+      wulfar_aye2
+      wulfar_beoffwithyou
+      wulfar_boilyourhead
+      wulfar_bumsoutthewindow
+      wulfar_didyouthreaten
+      wulfar_dontdosomething
+      wulfar_followme
+      wulfar_formalcomplaint
+      wulfar_gonnaneedawagon
+      wulfar_goodlucklanding
+      wulfar_hammertime
+      wulfar_hello
+      wulfar_hereicome
+      wulfar_herestheplan
+      wulfar_hmm
+      wulfar_hmmlong
+      wulfar_hmph
+      wulfar_howcouldyou
+      wulfar_huh
+      wulfar_icannotfall
+      wulfar_illwallopyourhead
+      wulfar_introduction
+      wulfar_introductionfull
+      wulfar_itsdone
+      wulfar_keepthehead
+      wulfar_laugh1
+      wulfar_laugh2
+      wulfar_letmehandlethis
+      wulfar_no
+      wulfar_nodesperate
+      wulfar_offyougo
+      wulfar_oops
+      wulfar_readyforawallop
+      wulfar_shh
+      wulfar_sigh
+      wulfar_takeahammering
+      wulfar_thankyou
+      wulfar_thatsright
+      wulfar_thatsyoudone
+      wulfar_theclancoulddo
+      wulfar_theyllnevertake
+      wulfar_thismightbeasqueeze
+      wulfar_thismighthurtabit
+      wulfar_thiswillhurtmore
+      wulfar_trustyourself
+      wulfar_tryandland
+      wulfar_uh
+      wulfar_upforthetask
+      wulfar_what
+      wulfar_youdidntthink
+      wulfar_youdidwell
+      wulfar_youdumpling
+      wulfar_yourebeaten
+      wulfar_youreoffyourhead
+      wulfar_youvebittenoff
+      wulfar_youvemadeamistake
+      wulfar_attack1
+      wulfar_attack2
+      wulfar_attack3
+      wulfar_attack4
+      wulfar_attack5
+      wulfar_attack6
+      wulfar_hit1
+      wulfar_hit2
+      wulfar_hit3
+      wulfar_hit4
+      wulfar_caesar
+      wulfar_commanderryota
+      wulfar_dog
+      wulfar_empresstenri
+      wulfar_enid
+      wulfar_errol
+      wulfar_errolorla
+      wulfar_felllord
+      wulfar_floran
+      wulfar_greenfinger
+      wulfar_koji
+      wulfar_lordemeric
+      wulfar_nuru
+      wulfar_orla
+      wulfar_queenmercia
+      wulfar_ragna
+      wulfar_sedge
+      wulfar_sigrid
+      wulfar_vampire
+      wulfar_vesper1
+      wulfar_vesper2
 ## Errol & Orla
-      twins_da: twins/twinsShoutDa
-      twins_hit: twins/twinsShoutHit
-      twins_laugh: twins/twinsShoutLaugh
-      twins_wondertwinpowers: twins/twinsShoutWonderTwinPowers
+      twins_da
+      twins_hit
+      twins_laugh
+      twins_wondertwinpowers
 ## Vesper
-      vesper_aurevoir: vesper/vesperShoutAuRevoir
-      vesper_beautifullyappointed: vesper/vesperShoutBeautifullyAppointed
-      vesper_bonnechance: vesper/vesperShoutBonneChance
-      vesper_caesar: vesper/vesperShoutCaesar
-      vesper_canefaitrien: vesper/vesperShoutCaNeFaitRien
-      vesper_cestlaguerre: vesper/vesperShoutCestLaGuerre
-      vesper_commanderryota: vesper/vesperShoutCommanderRyota
-      vesper_dog: vesper/vesperShoutDog
-      vesper_empresstenri: vesper/vesperShoutEmpressTenri
-      vesper_enid: vesper/vesperShoutEnid
-      vesper_errol: vesper/vesperShoutErrol
-      vesper_errorandawful: vesper/vesperShoutErrorAndAwful
-      vesper_felllord: vesper/vesperShoutFellLord
-      vesper_floran: vesper/vesperShoutFloran
-      vesper_flymypretty: vesper/vesperShoutFlyMyPretty
-      vesper_greenfingerzawan: vesper/vesperShoutGreenfingerZawan
-      vesper_hardlysurprising: vesper/vesperShoutHardlySurprising
-      vesper_hellowulfar: vesper/vesperShoutHelloWulfar
-      vesper_hit1: vesper/vesperShoutHit1
-      vesper_hit2: vesper/vesperShoutHit2
-      vesper_hit3: vesper/vesperShoutHit3
-      vesper_hit4: vesper/vesperShoutHit4
-      vesper_hit5: vesper/vesperShoutHit5
-      vesper_hm: vesper/vesperShoutHm
-      vesper_hmm1: vesper/vesperShoutHmm1
-      vesper_hmm2: vesper/vesperShoutHmm2
-      vesper_hmm3: vesper/vesperShoutHmm3
-      vesper_hmph: vesper/vesperShoutHmph
-      vesper_howdareyou: vesper/vesperShoutHowDareYou
-      vesper_howdelightful: vesper/vesperShoutHowDelightful
-      vesper_huh: vesper/vesperShoutHuh
-      vesper_icastalongshadow: vesper/vesperShoutICastALongShadow
-      vesper_illjustbeonmywaynow: vesper/vesperShoutIllJustBeOnMyWayNow
-      vesper_illwinthisgame: vesper/vesperShoutIllWinThisGame
-      vesper_introduction: vesper/vesperShoutIntroduction
-      vesper_itsvesperdarling: vesper/vesperShoutItsVesperDarling
-      vesper_iwantriches: vesper/vesperShoutIWantRiches
-      vesper_justajoke: vesper/vesperShoutJustAJoke
-      vesper_justhereforthegold: vesper/vesperShoutJustHereForTheGold
-      vesper_justwhatineeded: vesper/vesperShoutJustWhatINeeded
-      vesper_laugh1: vesper/vesperShoutLaugh1
-      vesper_laugh2: vesper/vesperShoutLaugh2
-      vesper_laugh3: vesper/vesperShoutLaugh3
-      vesper_laugh4: vesper/vesperShoutLaugh4
-      vesper_laugh5: vesper/vesperShoutLaugh5
-      vesper_nestcepas: vesper/vesperShoutNestcePas
-      vesper_no1: vesper/vesperShoutNo1
-      vesper_no2: vesper/vesperShoutNo2
-      vesper_noangry: vesper/vesperShoutNoAngry
-      vesper_noupset: vesper/vesperShoutNoUpset
-      vesper_nosmokewithoutfire: vesper/vesperShoutNoSmokeWithoutFire
-      vesper_nuru: vesper/vesperShoutNuru
-      vesper_oopsie: vesper/vesperShoutOopsie
-      vesper_orla: vesper/vesperShoutOrla
-      vesper_pluscachange: vesper/vesperShoutPlusCaChange
-      vesper_princekoji: vesper/vesperShoutPrinceKoji
-      vesper_queenmercia: vesper/vesperShoutQueenMercia
-      vesper_queldommage: vesper/vesperShoutQuelDommage
-      vesper_quitethecoupdetheatre: vesper/vesperShoutQuiteTheCoupDeTheatre
-      vesper_ragna: vesper/vesperShoutRagna
-      vesper_sedge: vesper/vesperShoutSedge
-      vesper_shesclearlyamoron: vesper/vesperShoutShesClearlyAMoron
-      vesper_shh: vesper/vesperShoutShh
-      vesper_shush: vesper/vesperShoutShush
-      vesper_sicem: vesper/vesperShoutSicEm
-      vesper_sigh: vesper/vesperShoutSigh
-      vesper_sighannoyed: vesper/vesperShoutSighAnnoyed
-      vesper_sigrid: vesper/vesperShoutSigrid
-      vesper_siremeric: vesper/vesperShoutSirEmeric
-      vesper_smokeandshadows: vesper/vesperShoutSmokeAndShadows
-      vesper_sosad: vesper/vesperShoutSoSad
-      vesper_thankyou: vesper/vesperShoutThankYou
-      vesper_theloot: vesper/vesperShoutTheLoot
-      vesper_thishasbeenentertaining: vesper/vesperShoutThisHasBeenEntertaining
-      vesper_turnthatfrown: vesper/vesperShoutTurnThatFrown
-      vesper_valder: vesper/vesperShoutValder
-      vesper_vampire: vesper/vesperShoutVampire
-      vesper_watchthis: vesper/vesperShoutWatchThis
-      vesper_welcometothedarkness: vesper/vesperShoutWelcomeToTheDarkness
-      vesper_welldoneme: vesper/vesperShoutWellDoneMe
-      vesper_what: vesper/vesperShoutWhat
-      vesper_whatsalittleturpitude: vesper/vesperShoutWhatsALittleTurpitude
-      vesper_wonderful: vesper/vesperShoutWonderful
-      vesper_wulfar: vesper/vesperShoutWulfar
-      vesper_yes1: vesper/vesperShoutYes1
-      vesper_yes2: vesper/vesperShoutYes2
-      vesper_youwillchoke: vesper/vesperShoutYouWillChoke
+      vesper_aurevoir
+      vesper_beautifullyappointed
+      vesper_bonnechance
+      vesper_caesar
+      vesper_canefaitrien
+      vesper_cestlaguerre
+      vesper_commanderryota
+      vesper_dog
+      vesper_empresstenri
+      vesper_enid
+      vesper_errol
+      vesper_errorandawful
+      vesper_felllord
+      vesper_floran
+      vesper_flymypretty
+      vesper_greenfingerzawan
+      vesper_hardlysurprising
+      vesper_hellowulfar
+      vesper_hit1
+      vesper_hit2
+      vesper_hit3
+      vesper_hit4
+      vesper_hit5
+      vesper_hm
+      vesper_hmm1
+      vesper_hmm2
+      vesper_hmm3
+      vesper_hmph
+      vesper_howdareyou
+      vesper_howdelightful
+      vesper_huh
+      vesper_icastalongshadow
+      vesper_illjustbeonmywaynow
+      vesper_illwinthisgame
+      vesper_introduction
+      vesper_itsvesperdarling
+      vesper_iwantriches
+      vesper_justajoke
+      vesper_justhereforthegold
+      vesper_justwhatineeded
+      vesper_laugh1
+      vesper_laugh2
+      vesper_laugh3
+      vesper_laugh4
+      vesper_laugh5
+      vesper_nestcepas
+      vesper_no1
+      vesper_no2
+      vesper_noangry
+      vesper_noupset
+      vesper_nosmokewithoutfire
+      vesper_nuru
+      vesper_oopsie
+      vesper_orla
+      vesper_pluscachange
+      vesper_princekoji
+      vesper_queenmercia
+      vesper_queldommage
+      vesper_quitethecoupdetheatre
+      vesper_ragna
+      vesper_sedge
+      vesper_shesclearlyamoron
+      vesper_shh
+      vesper_shush
+      vesper_sicem
+      vesper_sigh
+      vesper_sighannoyed
+      vesper_sigrid
+      vesper_siremeric
+      vesper_smokeandshadows
+      vesper_sosad
+      vesper_thankyou
+      vesper_theloot
+      vesper_thishasbeenentertaining
+      vesper_turnthatfrown
+      vesper_valder
+      vesper_vampire
+      vesper_watchthis
+      vesper_welcometothedarkness
+      vesper_welldoneme
+      vesper_what
+      vesper_whatsalittleturpitude
+      vesper_wonderful
+      vesper_wulfar
+      vesper_yes1
+      vesper_yes2
+      vesper_youwillchoke
 ## Unlockable (E)
-      elodie_amifree: elodie/elodieShoutAmIFree
-      elodie_anecessarymove: elodie/elodieShoutANecessaryMove
-      elodie_enteroblivion: elodie/elodieShoutEnterOblivion
-      elodie_farewell: elodie/elodieShoutFarewell
-      elodie_fatesworsethandeath: elodie/elodieShoutFatesWorseThanDeath
-      elodie_greetings: elodie/elodieShoutGreetings
-      elodie_hearmysong: elodie/elodieShoutHearMySong
-      elodie_hit1: elodie/elodieShoutHit1
-      elodie_hit2: elodie/elodieShoutHit2
-      elodie_hit3: elodie/elodieShoutHit3
-      elodie_hit4: elodie/elodieShoutHit4
-      elodie_hmm: elodie/elodieShoutHmm
-      elodie_hmph: elodie/elodieShoutHmph
-      elodie_iamsorry: elodie/elodieShoutIAmSorry
-      elodie_icannotallowthis: elodie/elodieShoutICannotAllowThis
-      elodie_iclaimyourheart: elodie/elodieShoutIClaimYourHeart
-      elodie_idowhatimust: elodie/elodieShoutIDoWhatIMust
-      elodie_introduction: elodie/elodieShoutIntroduction
-      elodie_isitover: elodie/elodieShoutIsItOver
-      elodie_isthereanotherway: elodie/elodieShoutIsThereAnotherWay
-      elodie_itisnotso: elodie/elodieShoutItIsNotSo
-      elodie_itmustbethisway: elodie/elodieShoutItMustBeThisWay
-      elodie_laugh1: elodie/elodieShoutLaugh1
-      elodie_laugh2: elodie/elodieShoutLaugh2
-      elodie_liar: elodie/elodieShoutLiar
-      elodie_myduty: elodie/elodieShoutMyDuty
-      elodie_no: elodie/elodieShoutNo
-      elodie_nodesperate: elodie/elodieShoutNoDesperate
-      elodie_requiem: elodie/elodieShoutRequiem
-      elodie_ishallplayyouasong: elodie/elodieShoutShallIPlayYouASong
-      elodie_sigh: elodie/elodieShoutSigh
-      elodie_silencefalls: elodie/elodieShoutSilenceFalls
-      elodie_thankyou: elodie/elodieShoutThankYou
-      elodie_thedarkness: elodie/elodieShoutTheDarkness
-      elodie_thisismyburden: elodie/elodieShoutThisIsMyBurden
-      elodie_thisisyourswansong: elodie/elodieShoutThisIsYourSwanSong
-      elodie_verywell: elodie/elodieShoutVeryWell
-      elodie_what: elodie/elodieShoutWhat
-      elodie_yes: elodie/elodieShoutYes
-      elodie_yourheartisweak: elodie/elodieShoutYourHeartIsWeak
-      elodie_youwontstopme: elodie/elodieShoutYouWontStopMe
+      elodie_amifree
+      elodie_anecessarymove
+      elodie_enteroblivion
+      elodie_farewell
+      elodie_fatesworsethandeath
+      elodie_greetings
+      elodie_hearmysong
+      elodie_hit1
+      elodie_hit2
+      elodie_hit3
+      elodie_hit4
+      elodie_hmm
+      elodie_hmph
+      elodie_iamsorry
+      elodie_icannotallowthis
+      elodie_iclaimyourheart
+      elodie_idowhatimust
+      elodie_introduction
+      elodie_isitover
+      elodie_isthereanotherway
+      elodie_itisnotso
+      elodie_itmustbethisway
+      elodie_laugh1
+      elodie_laugh2
+      elodie_liar
+      elodie_myduty
+      elodie_no
+      elodie_nodesperate
+      elodie_requiem
+      elodie_ishallplayyouasong
+      elodie_sigh
+      elodie_silencefalls
+      elodie_thankyou
+      elodie_thedarkness
+      elodie_thisismyburden
+      elodie_thisisyourswansong
+      elodie_verywell
+      elodie_what
+      elodie_yes
+      elodie_yourheartisweak
+      elodie_youwontstopme
 ## Unlockable (DM)
-      darkmercia_abandonallhope: darkmercia/darkmerciaShoutAbandonAllHope
-      darkmercia_absolutepower: darkmercia/darkmerciaShoutAbsolutePower
-      darkmercia_allshallfall: darkmercia/darkmerciaShoutAllShallFall
-      darkmercia_allwillfallbeforeme: darkmercia/darkmerciaShoutAllWillFallBeforeMe
-      darkmercia_attack1: darkmercia/darkmerciaShoutAttack1
-      darkmercia_attack2: darkmercia/darkmerciaShoutAttack2
-      darkmercia_attack3: darkmercia/darkmerciaShoutAttack3
-      darkmercia_attack4: darkmercia/darkmerciaShoutAttack4
-      darkmercia_attack5: darkmercia/darkmerciaShoutAttack5
-      darkmercia_darknessfalls: darkmercia/darkmerciaShoutDarknessFalls
-      darkmercia_dyinggasp: darkmercia/darkmerciaDieGasp
-      darkmercia_embraceyourend: darkmercia/darkmerciaShoutEmbraceYourEnd
-      darkmercia_farewell: darkmercia/darkmerciaShoutFarewell
-      darkmercia_greetings: darkmercia/darkmerciaShoutGreetings
-      darkmercia_hit1: darkmercia/darkmerciaShoutHit1
-      darkmercia_hit2: darkmercia/darkmerciaShoutHit2
-      darkmercia_hit3: darkmercia/darkmerciaShoutHit3
-      darkmercia_hit4: darkmercia/darkmerciaShoutHit4
-      darkmercia_hmph: darkmercia/darkmerciaShoutHmph
-      darkmercia_howcouldthisbe: darkmercia/darkmerciaShoutHowCouldThisBe
-      darkmercia_iamyou: darkmercia/darkmerciaShoutIAmYou
-      darkmercia_ibringruin: darkmercia/darkmerciaShoutIBringRuin
-      darkmercia_itsnotpossible: darkmercia/darkmerciaShoutItsNotPossible
-      darkmercia_joinme: darkmercia/darkmerciaShoutJoinMe
-      darkmercia_kingdomsfall: darkmercia/darkmerciaShoutKingdomsFall
-      darkmercia_laugh1: darkmercia/darkmerciaShoutLaugh1
-      darkmercia_laugh2: darkmercia/darkmerciaShoutLaugh2
-      darkmercia_laugh3: darkmercia/darkmerciaShoutLaugh3
-      darkmercia_no: darkmercia/darkmerciaShoutNo
-      darkmercia_oops: darkmercia/darkmerciaShoutOops
-      darkmercia_paletteswap: darkmercia/darkmerciaShoutPaletteSwap
-      darkmercia_pitiful: darkmercia/darkmerciaShoutPitiful
-      darkmercia_requiemspower: darkmercia/darkmerciaShoutRequiemsPower
-      darkmercia_sheisgone: darkmercia/darkmerciaShoutSheIsGone
-      darkmercia_sigh: darkmercia/darkmerciaShoutSigh
-      darkmercia_strongconquertheweak: darkmercia/darkmerciaShoutStrongConquerTheWeak
-      darkmercia_submittothedarkness: darkmercia/darkmerciaShoutSubmitToTheDarkness
-      darkmercia_thankyou: darkmercia/darkmerciaShoutThankYou
-      darkmercia_theabyssstaresback: darkmercia/darkmerciaShoutTheAbyssStaresBack
-      darkmercia_theendofallthings: darkmercia/darkmerciaShoutTheEndOfAllThings
-      darkmercia_thenproveit: darkmercia/darkmerciaShoutThenProveIt
-      darkmercia_verywell: darkmercia/darkmerciaShoutVeryWell
-      darkmercia_what: darkmercia/darkmerciaShoutWhat
-      darkmercia_whatisbestinlife: darkmercia/darkmerciaShoutWhatIsBestInLife
-      darkmercia_witnesstruestrength: darkmercia/darkmerciaShoutWitnessTrueStrength
-      darkmercia_yes: darkmercia/darkmerciaShoutYes
-      darkmercia_you: darkmercia/darkmerciaShoutYou
-      darkmercia_youareweak: darkmercia/darkmerciaShoutYouAreWeak
-      darkmercia_youchallengeme: darkmercia/darkmerciaShoutYouChallengeMe
+      darkmercia_abandonallhope
+      darkmercia_absolutepower
+      darkmercia_allshallfall
+      darkmercia_allwillfallbeforeme
+      darkmercia_attack1
+      darkmercia_attack2
+      darkmercia_attack3
+      darkmercia_attack4
+      darkmercia_attack5
+      darkmercia_darknessfalls
+      darkmercia_dyinggasp
+      darkmercia_embraceyourend
+      darkmercia_farewell
+      darkmercia_greetings
+      darkmercia_hit1
+      darkmercia_hit2
+      darkmercia_hit3
+      darkmercia_hit4
+      darkmercia_hmph
+      darkmercia_howcouldthisbe
+      darkmercia_iamyou
+      darkmercia_ibringruin
+      darkmercia_itsnotpossible
+      darkmercia_joinme
+      darkmercia_kingdomsfall
+      darkmercia_laugh1
+      darkmercia_laugh2
+      darkmercia_laugh3
+      darkmercia_no
+      darkmercia_oops
+      darkmercia_paletteswap
+      darkmercia_pitiful
+      darkmercia_requiemspower
+      darkmercia_sheisgone
+      darkmercia_sigh
+      darkmercia_strongconquertheweak
+      darkmercia_submittothedarkness
+      darkmercia_thankyou
+      darkmercia_theabyssstaresback
+      darkmercia_theendofallthings
+      darkmercia_thenproveit
+      darkmercia_verywell
+      darkmercia_what
+      darkmercia_whatisbestinlife
+      darkmercia_witnesstruestrength
+      darkmercia_yes
+      darkmercia_you
+      darkmercia_youareweak
+      darkmercia_youchallengeme
 ## Unlockable (M)
-      mercival_attack1: mercival/mercivalShoutAttack1
-      mercival_attack2: mercival/mercivalShoutAttack2
-      mercival_attack3: mercival/mercivalShoutAttack3
-      mercival_attack4: mercival/mercivalShoutAttack4
-      mercival_didnthavetobethisway: mercival/mercivalShoutDidntHaveToBeThisWay
-      mercival_die: mercival/mercivalShoutDie
-      mercival_donotfalter: mercival/mercivalShoutDoNotFalter
-      mercival_donotlosehope: mercival/mercivalShoutDoNotLoseHope
-      mercival_donotholdback: mercival/mercivalShoutDontHoldBack
-      mercival_doyouunderstand: mercival/mercivalShoutDoYouUnderstand
-      mercival_emeric: mercival/mercivalShoutEmeric
-      mercival_farewell: mercival/mercivalShoutFarewell
-      mercival_greetings: mercival/mercivalShoutGreetings
-      mercival_hellooldfriend: mercival/mercivalShoutHelloOldFriend
-      mercival_hit1: mercival/mercivalShoutHit1
-      mercival_hit2: mercival/mercivalShoutHit2
-      mercival_hit3: mercival/mercivalShoutHit3
-      mercival_hit4: mercival/mercivalShoutHit4
-      mercival_hmph: mercival/mercivalShoutHmph
-      mercival_iamwithyou: mercival/mercivalShoutIAmWithYou
-      mercival_ibelieveinyou: mercival/mercivalShoutIBelieveInYou
-      mercival_itsinsafehands: mercival/mercivalShoutItsInSafeHands
-      mercival_laugh1: mercival/mercivalShoutLaugh1
-      mercival_laugh2: mercival/mercivalShoutLaugh2
-      mercival_laugh3: mercival/mercivalShoutLaugh3
-      mercival_listen: mercival/mercivalShoutListen
-      mercival_mercia1: mercival/mercivalShoutMercia1
-      mercival_mercia2: mercival/mercivalShoutMercia2
-      mercival_mylittlebluebird1: mercival/mercivalShoutMyLittleBlueBird1
-      mercival_mylittlebluebird2: mercival/mercivalShoutMyLittleBlueBird2
-      mercival_no: mercival/mercivalShoutNo
-      mercival_offwego: mercival/mercivalShoutOffWeGo
-      mercival_safehands: mercival/mercivalShoutSafeHands
-      mercival_sigh: mercival/mercivalShoutSigh
-      mercival_steelyourself: mercival/mercivalShoutSteelYourself
-      mercival_tellmercia: mercival/mercivalShoutTellMercia
-      mercival_thankyou: mercival/mercivalShoutThankYou
-      mercival_thelightshallnotfade: mercival/mercivalShoutTheLightShallNotFade
-      mercival_themorethemerrier: mercival/mercivalShoutTheMoreTheMerrier
-      mercival_thisshallserveuswell: mercival/mercivalShoutThisShallServeUsWell
-      mercival_toarms: mercival/mercivalShoutToArms
-      mercival_togetherwestand: mercival/mercivalShoutTogetherWeStand
-      mercival_verywellthen: mercival/mercivalShoutVeryWellThen
-      mercival_weshallprevail: mercival/mercivalShoutWeShallPrevail
-      mercival_what: mercival/mercivalShoutWhat
-      mercival_whoops: mercival/mercivalShoutWhoops
-      mercival_worthyadversary: mercival/mercivalShoutWorthyAdversary
-      mercival_yes: mercival/mercivalShoutYes
-      mercival_youhaveneverletmedown: mercival/mercivalShoutYouHaveNeverLetMeDown
-      mercival_youhavetoknowthesethings: mercival/mercivalShoutYouHaveToKnowTheseThings
-      mercival_youmustlisten: mercival/mercivalShoutYouMustListen
-      mercival_ghost_attack1: mercival/mercivalGhostShoutAttack1
-      mercival_ghost_attack2: mercival/mercivalGhostShoutAttack2
-      mercival_ghost_attack3: mercival/mercivalGhostShoutAttack3
-      mercival_ghost_attack4: mercival/mercivalGhostShoutAttack4
-      mercival_ghost_die: mercival/mercivalGhostShoutDie
-      mercival_ghost_didnthavetobethisway: mercival/mercivalGhostShoutDidntHaveToBeThisWay
-      mercival_ghost_donotfalter: mercival/mercivalGhostShoutDoNotFalter
-      mercival_ghost_donotlosehope: mercival/mercivalGhostShoutDoNotLoseHope
-      mercival_ghost_donotholdback: mercival/mercivalGhostShoutDontHoldBack
-      mercival_ghost_doyouunderstand: mercival/mercivalGhostShoutDoYouUnderstand
-      mercival_ghost_emeric: mercival/mercivalGhostShoutEmeric
-      mercival_ghost_farewell: mercival/mercivalGhostShoutFarewell
-      mercival_ghost_greetings: mercival/mercivalGhostShoutGreetings
-      mercival_ghost_hellooldfriend: mercival/mercivalGhostShoutHelloOldFriend
-      mercival_ghost_hit1: mercival/mercivalGhostShoutHit1
-      mercival_ghost_hit2: mercival/mercivalGhostShoutHit2
-      mercival_ghost_hit3: mercival/mercivalGhostShoutHit3
-      mercival_ghost_hit4: mercival/mercivalGhostShoutHit4
-      mercival_ghost_hmph: mercival/mercivalGhostShoutHmph
-      mercival_ghost_iamwithyou: mercival/mercivalGhostShoutIAmWithYou
-      mercival_ghost_ibelieveinyou: mercival/mercivalGhostShoutIBelieveInYou
-      mercival_ghost_itsinsafehands: mercival/mercivalGhostShoutItsInSafeHands
-      mercival_ghost_laugh1: mercival/mercivalGhostShoutLaugh1
-      mercival_ghost_laugh2: mercival/mercivalGhostShoutLaugh2
-      mercival_ghost_laugh3: mercival/mercivalGhostShoutLaugh3
-      mercival_ghost_listen: mercival/mercivalGhostShoutListen
-      mercival_ghost_mercia1: mercival/mercivalGhostShoutMercia1
-      mercival_ghost_mercia2: mercival/mercivalGhostShoutMercia2
-      mercival_ghost_mylittlebluebird1: mercival/mercivalGhostShoutMyLittleBlueBird1
-      mercival_ghost_mylittlebluebird2: mercival/mercivalGhostShoutMyLittleBlueBird2
-      mercival_ghost_no: mercival/mercivalGhostShoutNo
-      mercival_ghost_offwego: mercival/mercivalGhostShoutOffWeGo
-      mercival_ghost_safehands: mercival/mercivalGhostShoutSafeHands
-      mercival_ghost_sigh: mercival/mercivalGhostShoutSigh
-      mercival_ghost_steelyourself: mercival/mercivalGhostShoutSteelYourself
-      mercival_ghost_tellmercia: mercival/mercivalGhostShoutTellMercia
-      mercival_ghost_thankyou: mercival/mercivalGhostShoutThankYou
-      mercival_ghost_thelightshallnotfade: mercival/mercivalGhostShoutTheLightShallNotFade
-      mercival_ghost_themorethemerrier: mercival/mercivalGhostShoutTheMoreTheMerrier
-      mercival_ghost_thisshallserveuswell: mercival/mercivalGhostShoutThisShallServeUsWell
-      mercival_ghost_toarms: mercival/mercivalGhostShoutToArms
-      mercival_ghost_togetherwestand: mercival/mercivalGhostShoutTogetherWeStand
-      mercival_ghost_verywellthen: mercival/mercivalGhostShoutVeryWellThen
-      mercival_ghost_weshallprevail: mercival/mercivalGhostShoutWeShallPrevail
-      mercival_ghost_what: mercival/mercivalGhostShoutWhat
-      mercival_ghost_whoops: mercival/mercivalGhostShoutWhoops
-      mercival_ghost_worthyadversary: mercival/mercivalGhostShoutWorthyAdversary
-      mercival_ghost_yes: mercival/mercivalGhostShoutYes
-      mercival_ghost_youhaveneverletmedown: mercival/mercivalGhostShoutYouHaveNeverLetMeDown
-      mercival_ghost_youhavetoknowthesethings: mercival/mercivalGhostShoutYouHaveToKnowTheseThings
-      mercival_ghost_youmustlisten: mercival/mercivalGhostShoutYouMustListen
+      mercival_attack1
+      mercival_attack2
+      mercival_attack3
+      mercival_attack4
+      mercival_didnthavetobethisway
+      mercival_die
+      mercival_donotfalter
+      mercival_donotlosehope
+      mercival_donotholdback
+      mercival_doyouunderstand
+      mercival_emeric
+      mercival_farewell
+      mercival_greetings
+      mercival_hellooldfriend
+      mercival_hit1
+      mercival_hit2
+      mercival_hit3
+      mercival_hit4
+      mercival_hmph
+      mercival_iamwithyou
+      mercival_ibelieveinyou
+      mercival_itsinsafehands
+      mercival_laugh1
+      mercival_laugh2
+      mercival_laugh3
+      mercival_listen
+      mercival_mercia1
+      mercival_mercia2
+      mercival_mylittlebluebird1
+      mercival_mylittlebluebird2
+      mercival_no
+      mercival_offwego
+      mercival_safehands
+      mercival_sigh
+      mercival_steelyourself
+      mercival_tellmercia
+      mercival_thankyou
+      mercival_thelightshallnotfade
+      mercival_themorethemerrier
+      mercival_thisshallserveuswell
+      mercival_toarms
+      mercival_togetherwestand
+      mercival_verywellthen
+      mercival_weshallprevail
+      mercival_what
+      mercival_whoops
+      mercival_worthyadversary
+      mercival_yes
+      mercival_youhaveneverletmedown
+      mercival_youhavetoknowthesethings
+      mercival_youmustlisten
+      mercival_ghost_attack1
+      mercival_ghost_attack2
+      mercival_ghost_attack3
+      mercival_ghost_attack4
+      mercival_ghost_die
+      mercival_ghost_didnthavetobethisway
+      mercival_ghost_donotfalter
+      mercival_ghost_donotlosehope
+      mercival_ghost_donotholdback
+      mercival_ghost_doyouunderstand
+      mercival_ghost_emeric
+      mercival_ghost_farewell
+      mercival_ghost_greetings
+      mercival_ghost_hellooldfriend
+      mercival_ghost_hit1
+      mercival_ghost_hit2
+      mercival_ghost_hit3
+      mercival_ghost_hit4
+      mercival_ghost_hmph
+      mercival_ghost_iamwithyou
+      mercival_ghost_ibelieveinyou
+      mercival_ghost_itsinsafehands
+      mercival_ghost_laugh1
+      mercival_ghost_laugh2
+      mercival_ghost_laugh3
+      mercival_ghost_listen
+      mercival_ghost_mercia1
+      mercival_ghost_mercia2
+      mercival_ghost_mylittlebluebird1
+      mercival_ghost_mylittlebluebird2
+      mercival_ghost_no
+      mercival_ghost_offwego
+      mercival_ghost_safehands
+      mercival_ghost_sigh
+      mercival_ghost_steelyourself
+      mercival_ghost_tellmercia
+      mercival_ghost_thankyou
+      mercival_ghost_thelightshallnotfade
+      mercival_ghost_themorethemerrier
+      mercival_ghost_thisshallserveuswell
+      mercival_ghost_toarms
+      mercival_ghost_togetherwestand
+      mercival_ghost_verywellthen
+      mercival_ghost_weshallprevail
+      mercival_ghost_what
+      mercival_ghost_whoops
+      mercival_ghost_worthyadversary
+      mercival_ghost_yes
+      mercival_ghost_youhaveneverletmedown
+      mercival_ghost_youhavetoknowthesethings
+      mercival_ghost_youmustlisten
 ## Errol (Solo)
-      errol_anybodyhome: twins/errolShoutAnybodyHome
-      errol_aye: twins/errolShoutAye
-      errol_butyejustsaid: twins/errolShoutButYeJustSaid
-      errol_canwereallytakethis: twins/errolShoutCanWeReallyTakeThis
-      errol_doesthismeantheyllrun: twins/errolShoutWillTheyRunAway
-      errol_havewelostthem: twins/errolShoutHaveWeLostThem
-      errol_hello: twins/errolShoutHello
-      errol_herewego: twins/errolShoutHereWeGo
-      errol_hesamazin: twins/errolShoutHesAmazin
-      errol_hm1: twins/errolShoutHm1
-      errol_hm2: twins/errolShoutHm2
-      errol_hmm: twins/errolShoutHmm
-      errol_huh: twins/errolShoutHuh
-      errol_idinnaelikeit: twins/errolShoutIDidntLikeIt
-      errol_ifyoudonnaebackoff: twins/errolShoutIfYouDontBackOff
-      errol_imamagesortof: twins/errolShoutImAMage
-      errol_imerrol: twins/errolShoutIntroduction
-      errol_imscared: twins/errolShoutImScared
-      errol_ireadinabook: twins/errolShoutReadInABook
-      errol_keepyourheaddown: twins/errolShoutKeepYourHeadDown
-      errol_laugh1: twins/errolShoutLaugh1
-      errol_laugh2: twins/errolShoutLaugh2
-      errol_laugh3: twins/errolShoutLaugh3
-      errol_laughnervous: twins/errolShoutLaughNervous
-      errol_letshopethisworks: twins/errolShoutLetsHopeThisWorks
-      errol_letssticktogether: twins/errolShoutLetsStickTogether
-      errol_no: twins/errolShoutNo1
-      errol_nodistressed: twins/errolShoutNo2
-      errol_ochaye: twins/errolShoutOchAye
-      errol_ochno: twins/errolShoutOchNo
-      errol_oh: twins/errolShoutOh
-      errol_okayherewego: twins/errolShoutOkayHereWeGo
+      errol_anybodyhome
+      errol_aye
+      errol_butyejustsaid
+      errol_canwereallytakethis
+      errol_doesthismeantheyllrun
+      errol_havewelostthem
+      errol_hello
+      errol_herewego
+      errol_hesamazin
+      errol_hm1
+      errol_hm2
+      errol_hmm
+      errol_huh
+      errol_idinnaelikeit
+      errol_ifyoudonnaebackoff
+      errol_imamagesortof
+      errol_imerrol
+      errol_imscared
+      errol_ireadinabook
+      errol_keepyourheaddown
+      errol_laugh1
+      errol_laugh2
+      errol_laugh3
+      errol_laughnervous
+      errol_letshopethisworks
+      errol_letssticktogether
+      errol_no
+      errol_nodistressed
+      errol_ochaye
+      errol_ochno
+      errol_oh
+      errol_okayherewego
       errol_oops: twins/errolShoutOops
-      errol_orlarun: twins/errolShoutOrlaRun
-      errol_shhh: twins/errolShoutShh
-      errol_sigh: twins/errolShoutSigh
-      errol_sorryda: twins/errolShoutSorryDa
-      errol_stronglywordedletter: twins/errolShoutStronglyWordedLetter
-      errol_thanksda: twins/errolShoutThanksDad
-      errol_thankye: twins/errolShoutThankYou
-      errol_thisisneright: twins/errolShoutThisIsntRight
-      errol_thisllbeloud: twins/errolShoutThisWillBeLoud
-      errol_thisllkeepussafe: twins/errolShoutThisWillKeepUsSafe
-      errol_uh: twins/errolShoutUh
-      errol_um: twins/errolShoutUm
-      errol_wedidit: twins/errolShoutWeDidIt
-      errol_wehavetobecareful: twins/errolShoutWeHaveToBeCareful
-      errol_wemadeit: twins/errolShoutWeMadeIt
-      errol_what: twins/errolShoutWhat
-      errol_whoa: twins/errolShoutWhoa
-      errol_wondertwinspower: twins/errolShoutWonderTwinPowers
-      errol_wontthatgetuskilled: twins/errolShoutWontThatGetUsKilled
-      errol_wow: twins/errolShoutWow
-      errol_wowitworked: twins/errolShoutWowItWorked
-      errol_attack1: twins/errolShoutAttack1
-      errol_attack2: twins/errolShoutAttack2
-      errol_attack3: twins/errolShoutAttack3
-      errol_hit1: twins/errolShoutHit1
-      errol_hit2: twins/errolShoutHit2
-      errol_hit3: twins/errolShoutHit3
-      errol_hit4: twins/errolShoutHit4
-      errol_hit5: twins/errolShoutHit5
-      errol_guard1: twins/errolShoutGuard1
-      errol_guard2: twins/errolShoutGuard2
-      errol_caesar: twins/errolShoutCaesar
-      errol_commanderryota: twins/errolShoutRyota
-      errol_da: twins/errolShoutDa1
-      errol_dashout: twins/errolShoutDa2
-      errol_dog: twins/errolShoutDog
-      errol_enid: twins/errolShoutEnid
-      errol_greenfinger: twins/errolShoutGreenfinger
-      errol_koji: twins/errolShoutKoji
-      errol_lordemeric: twins/errolShoutEmeric
-      errol_nuru: twins/errolShoutNuru
-      errol_orla: twins/errolShoutOrla1
-      errol_orlashout: twins/errolShoutOrla2
-      errol_queenmercia: twins/errolShoutMercia
-      errol_ragna: twins/errolShoutRagna
-      errol_sedge: twins/errolShoutSedge
-      errol_sigrid: twins/errolShoutSigrid
-      errol_sirvalder: twins/errolShoutValder
-      errol_tenri: twins/errolShoutTenri
-      errol_vesper: twins/errolShoutVesper1
-      errol_vespersurprised: twins/errolShoutVesper2
-      twins_da: twins/twinsShoutDa
-      twins_hit: twins/twinsShoutHit
-      twins_laugh: twins/twinsShoutLaugh
-      twins_wondertwinpowers: twins/twinsShoutWonderTwinPowers
+      errol_orlarun
+      errol_shhh
+      errol_sigh
+      errol_sorryda
+      errol_stronglywordedletter
+      errol_thanksda
+      errol_thankye
+      errol_thisisneright
+      errol_thisllbeloud
+      errol_thisllkeepussafe
+      errol_uh
+      errol_um
+      errol_wedidit
+      errol_wehavetobecareful
+      errol_wemadeit
+      errol_what
+      errol_whoa
+      errol_wondertwinspower
+      errol_wontthatgetuskilled
+      errol_wow
+      errol_wowitworked
+      errol_attack1
+      errol_attack2
+      errol_attack3
+      errol_hit1
+      errol_hit2
+      errol_hit3
+      errol_hit4
+      errol_hit5
+      errol_guard1
+      errol_guard2
+      errol_caesar
+      errol_commanderryota
+      errol_da
+      errol_dashout
+      errol_dog
+      errol_enid
+      errol_greenfinger
+      errol_koji
+      errol_lordemeric
+      errol_nuru
+      errol_orla
+      errol_orlashout
+      errol_queenmercia
+      errol_ragna
+      errol_sedge
+      errol_sigrid
+      errol_sirvalder
+      errol_tenri
+      errol_vesper
+      errol_vespersurprised
+      twins_da
+      twins_hit
+      twins_laugh
+      twins_wondertwinpowers
 ## Orla (Solo)
-      orla_acuteweebeastie: twins/orlaShoutCuteWeeBeastie
-      orla_alwright: twins/orlaShoutAlright
-      orla_arewethereyet: twins/orlaShoutAreWeThereYet
-      orla_aye: twins/orlaShoutAye
-      orla_bombsaway: twins/orlaShoutBombsAway
-      orla_bullseye: twins/orlaShoutBullseye
-      orla_didyeseeme: twins/orlaShoutDidYouSeeMe
-      orla_donnaeunderestimateme: twins/orlaShoutDontUnderestimateMe
-      orla_finderskeepers: twins/orlaShoutFindersKeepers
-      orla_goodgearcomesin: twins/orlaShoutGoodGear
-      orla_haha: twins/orlaShoutHaha
-      orla_hmm: twins/orlaShoutHm2
-      orla_hmmquestion: twins/orlaShoutHm1
-      orla_hmmthinking: twins/orlaShoutHmm
-      orla_huh: twins/orlaShoutHuh
-      orla_iknowahagwhen: twins/orlaShoutIKnowAHag
-      orla_imangry: twins/orlaShoutImAngry
-      orla_imgonnaehitemright: twins/orlaShoutRightBetweenTheEyes
-      orla_imorla: twins/orlaShoutIntroduction
-      orla_imsorryda: twins/orlaShoutImSorryDa
-      orla_ireckonicandothat: twins/orlaShoutReckonICanDoThat
-      orla_itsmeandyouerrol: twins/orlaShoutItsMeAndYou
-      orla_iwasne: twins/orlaShoutIWasne
-      orla_laugh1: twins/orlaShoutLaugh1
-      orla_laugh2: twins/orlaShoutLaugh2
-      orla_no: twins/orlaShoutNo
-      orla_nodistressed: twins/orlaShoutNoDistressed
-      orla_nowweretalking: twins/orlaShoutNowWereTalking
-      orla_oops: twins/orlaShoutOops
-      orla_peskycritter: twins/orlaShoutPeskyCritter
-      orla_restinpeace: twins/orlaShoutWhatHappenedToRestInPeace
-      orla_restinpieces: twins/orlaShoutRestInPieces
-      orla_shhh: twins/orlaShoutShhh
-      orla_shutyerface: twins/orlaShoutShutYourFace
-      orla_sneakierthanashadow: twins/orlaShoutSneakierThanAShadow
-      orla_sigh: twins/orlaShoutSigh
-      orla_thankye: twins/orlaShoutThankYou
-      orla_thatwasgreat: twins/orlaShoutThatWasGreat
-      orla_thatwastough: twins/orlaShoutThatWasTough
-      orla_theycannaehurtusnow: twins/orlaShoutTheyCantHurtUsNow
-      orla_theywontseethiscoming: twins/orlaShoutTheyWontSeeThisComing
-      orla_thislldonicely: twins/orlaShoutThisWillDoNicely
-      orla_timetogo: twins/orlaShoutTimeToGo
-      orla_twoheadsarebetter: twins/orlaShoutTwoHeadsAreBetter
-      orla_uh: twins/orlaShoutUh
-      orla_wereinvincible: twins/orlaShoutWereInvincible
-      orla_wevegotthiserrol: twins/orlaShoutWeveGotThis
-      orla_what: twins/orlaShoutWhat
-      orla_whatacowbag: twins/orlaShoutWhatACowbag
-      orla_whatsitfeelliketo: twins/orlaShoutWhatsItFeelLike
-      orla_wondertwinpowers: twins/orlaShoutWonderTwinPowers
-      orla_yebahookie: twins/orlaShoutYeBahookie
-      orla_youdonnaewanttomess: twins/orlaShoutImAnOutlaw
-      orla_yergoindown: twins/orlaShoutYoureGoingDown
-      orla_attack1: twins/orlaShoutAttack1
-      orla_attack2: twins/orlaShoutAttack2
-      orla_attack3: twins/orlaShoutAttack3
-      orla_attack4: twins/orlaShoutAttack4
-      orla_hit1: twins/orlaShoutHit1
-      orla_hit2: twins/orlaShoutHit2
-      orla_hit3: twins/orlaShoutHit3
-      orla_hit4: twins/orlaShoutHit4
-      orla_hit5: twins/orlaShoutHit5
-      orla_caesar: twins/orlaShoutCaesar
-      orla_da: twins/orlaShoutDa1
-      orla_dashout: twins/orlaShoutDa2
-      orla_dog: twins/orlaShoutDog
-      orla_enid: twins/orlaShoutEnid
-      orla_errol: twins/orlaShoutErrol1
-      orla_errolshout: twins/orlaShoutErrol2
-      orla_greenfinger: twins/orlaShoutGreenfinger
-      orla_koji: twins/orlaShoutKoji
-      orla_mercia: twins/orlaShoutMercia
-      orla_mremeric: twins/orlaShoutEmeric
-      orla_nuru: twins/orlaShoutNuru
-      orla_ragna: twins/orlaShoutRagna
-      orla_ryota: twins/orlaShoutRyota
-      orla_sedge: twins/orlaShoutSedge
-      orla_sigrid: twins/orlaShoutSigrid
-      orla_tenri: twins/orlaShoutTenri
-      orla_valder: twins/orlaShoutValder
-      orla_vesper: twins/orlaShoutVesper1
-      orla_vespersurprised: twins/orlaShoutVesper2
-      twins_da: twins/twinsShoutDa
-      twins_hit: twins/twinsShoutHit
-      twins_laugh: twins/twinsShoutLaugh
-      twins_wondertwinpowers: twins/twinsShoutWonderTwinPowers
+      orla_acuteweebeastie
+      orla_alwright
+      orla_arewethereyet
+      orla_aye
+      orla_bombsaway
+      orla_bullseye
+      orla_didyeseeme
+      orla_donnaeunderestimateme
+      orla_finderskeepers
+      orla_goodgearcomesin
+      orla_haha
+      orla_hmm
+      orla_hmmquestion
+      orla_hmmthinking
+      orla_huh
+      orla_iknowahagwhen
+      orla_imangry
+      orla_imgonnaehitemright
+      orla_imorla
+      orla_imsorryda
+      orla_ireckonicandothat
+      orla_itsmeandyouerrol
+      orla_iwasne
+      orla_laugh1
+      orla_laugh2
+      orla_no
+      orla_nodistressed
+      orla_nowweretalking
+      orla_oops
+      orla_peskycritter
+      orla_restinpeace
+      orla_restinpieces
+      orla_shhh
+      orla_shutyerface
+      orla_sneakierthanashadow
+      orla_sigh
+      orla_thankye
+      orla_thatwasgreat
+      orla_thatwastough
+      orla_theycannaehurtusnow
+      orla_theywontseethiscoming
+      orla_thislldonicely
+      orla_timetogo
+      orla_twoheadsarebetter
+      orla_uh
+      orla_wereinvincible
+      orla_wevegotthiserrol
+      orla_what
+      orla_whatacowbag
+      orla_whatsitfeelliketo
+      orla_wondertwinpowers
+      orla_yebahookie
+      orla_youdonnaewanttomess
+      orla_yergoindown
+      orla_attack1
+      orla_attack2
+      orla_attack3
+      orla_attack4
+      orla_hit1
+      orla_hit2
+      orla_hit3
+      orla_hit4
+      orla_hit5
+      orla_caesar
+      orla_da
+      orla_dashout
+      orla_dog
+      orla_enid
+      orla_errol
+      orla_errolshout
+      orla_greenfinger
+      orla_koji
+      orla_mercia
+      orla_mremeric
+      orla_nuru
+      orla_ragna
+      orla_ryota
+      orla_sedge
+      orla_sigrid
+      orla_tenri
+      orla_valder
+      orla_vesper
+      orla_vespersurprised
+      twins_da
+      twins_hit
+      twins_laugh
+      twins_wondertwinpowers
 ## Generic Commanders
 All generic commanders can utilise shouts for the Cavalry class, comprised entirely of Floran sounds. This includes:
 
