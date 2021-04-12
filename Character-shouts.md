@@ -1183,19 +1183,16 @@ All generic commanders can utilise shouts for the Cavalry class, which includes 
 
 *Please note the faction type of a commander rarely aligns with the thematic factions of the images and naming.*
 
-### Cherrystone / Outlaws
+### Cherrystone
+For the purposes of these shouts, Outlaws automatically use Cherrystone shouts, so are functionally identical.
+
 This includes:
 
 * Cherrystone
-* Felheim
-* Floran
-* Heavensong
 * Outlaw
 * Soldiers
 * Thief
 * Villager
-
-The shouts include:
 
       soldier_shout1
       soldier_shout2
@@ -1244,12 +1241,27 @@ The shouts include:
       merfolk_shout1
       merfolk_shout2
 
+### Felheim
+This includes:
+
+* Felheim
+
+      soldier_blue_shout1
+      soldier_blue_shout2
+      undead_shout1
+      undead_shout2
+      knight_shout1
+      knight_shout2
+      knight_shout3
+      knight_shout4
+      knight_shout5
+      knight_shout6
+
 ### Heavensong
 This includes:
 
+* Heavensong
 * Soldiers 2
-
-The shouts include: 
 
       soldier_yellow_shout1
       soldier_yellow_shout2
@@ -1279,3 +1291,22 @@ The shouts include:
       soldier_green_hit1
       soldier_green_hit2
       soldier_green_hit3
+
+### Floran
+This includes:
+
+* Floran
+
+      soldier_green_shout1
+      soldier_green_shout2
+      soldier_green_shout3
+      soldier_green_shout4
+      soldier_green_shout5
+      soldier_green_shout6
+      soldier_green_hit1
+      soldier_green_hit2
+      soldier_green_hit3
+      knight_green_shout1
+      knight_green_shout2
+      knight_green_shout3
+      knight_green_shout4
