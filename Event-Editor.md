@@ -2,14 +2,14 @@ This page documents the tools unlocked for the Event Editor through the mod.
 
 # Actions
 ### UI: Show Dialogue Box (with Shout)
-This is an expanded version of `UI: Show Dialogue Box`. The only change is it adds a fourth row labeled "Text", marked in magenta.
-The additional row is a reference to an in-game sound file. The reference is based on the file names of sound files.
+This is an expanded version of `UI: Show Dialogue Box', adding a new text row for typing in audio dialogue to be played when the dialogue box appears.
+The text to type in refers to a 'shout' of the character to be played.
 
-As far as is known, you can only use sound files associated to the speaking character.
+You can only use character shouts associated to the speaking character, for example you can only use Mercia's "Healing Aura!" shout when the portrait is of Mercia.
 
-If a sound file reference is invalid, it will simply produce no sound.
+If a shout reference is invalid, it will simply produce no sound.
 
-You can find a list of all sound references used here on the [[Sound files page|Sound files]]
+You can find a list of all shout references used here on the [[Character shouts page|Character shouts]]
 
 ### Dev: Set Match Seed
 This sets the seed for a match, pre-determining the RNG so long as actions taken are identical.
