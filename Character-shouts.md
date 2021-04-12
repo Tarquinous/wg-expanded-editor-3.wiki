@@ -1,4 +1,6 @@
-A list of documented sound file references for the event `UI: Show Dialogue Box (with Shout)`
+A list of documented 'shout' sounds for the event `UI: Show Dialogue Box (with Shout)`
+When using the event, you may specify a 'shout' sound to be played alongside the dialogue box. It should be written into the event exactly as shown.
+
 
 # Sound Files
 ## Mercia
