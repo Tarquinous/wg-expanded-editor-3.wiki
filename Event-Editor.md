@@ -2,6 +2,8 @@ This page documents the tools unlocked for the Event Editor through the mod.
 
 # Actions
 ### UI: Show Dialogue Box (with Shout)
+[[images/dialogue_with_shout.png]]
+
 This is an expanded version of `UI: Show Dialogue Box', adding a new text row for typing in audio dialogue to be played when the dialogue box appears.
 The text to type in refers to a 'shout' of the character to be played.
 
@@ -12,10 +14,16 @@ If a shout reference is invalid, it will simply produce no sound.
 You can find a list of all shout references used here on the [[Character shouts page|Character shouts]]
 
 ### Dev: Set Match Seed
+[[images/set-match-seed.png]]
+
 This sets the seed for a match, pre-determining the RNG so long as actions taken are identical.
 
 ### Dev: Show Message
-The input text will be output as plaintext to the game's 'console', a line-feed output on the bottom-right of the screen. Each message stays on-screen for several seconds. There is no text formatting available.
+[[images/show-message.png]]
+
+The input text will be output as plaintext to the game's 'console', a line-feed output on the bottom-right of the screen. Each message stays on-screen for several seconds. There is no text formatting available. Below is an example of how this output looks on-screen.
+
+[[images/show-message_example.png]]
 
 Inputting multiple lines will push old ones up, but they will always disappear after a set time.
 
