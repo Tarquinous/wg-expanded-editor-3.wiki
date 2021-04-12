@@ -2,7 +2,6 @@ This page documents the tools unlocked for the Event Editor through the mod.
 
 #### Table of Contents
 - [Actions](#actions)
-    + [Campaign: Add Cutscene](#campaign--add-cutscene)
     + [Dev: Add UI Tutorial](#dev--add-ui-tutorial)
     + [Dev: Force Action](#dev--force-action)
     + [Dev: Force Tutoral](#dev--force-tutoral)
