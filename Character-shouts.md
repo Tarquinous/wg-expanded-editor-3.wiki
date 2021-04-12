@@ -1181,6 +1181,8 @@ If you want to use Mercia, and have her shout "Healing aura!" with her dialogue 
 ## Generic Commanders
 All generic commanders can utilise shouts for the Cavalry class, which includes voicelines for many unit types across each faction. This is affected bt the faction type of the generic commander.
 
+*Please note the faction type of a commander rarely aligns with the thematic factions of the images and naming.*
+
 ### Cherrystone / Outlaws
 This includes:
 
