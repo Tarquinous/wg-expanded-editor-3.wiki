@@ -1180,7 +1180,7 @@ If you want to use Mercia, and have her shout "Healing aura!" with her dialogue 
       twins_laugh
       twins_wondertwinpowers
 ## Generic Commanders
-All generic commanders can utilise shouts for the Cavalry class, comprised entirely of Floran sounds. This includes:
+All generic commanders can utilise shouts for the Cavalry class, which includes voicelines for many unit types across each faction. This includes:
 
 * Cherrystone
 * Felheim
