@@ -33,7 +33,7 @@ For example, this means you may only use Sigrid's shouts when the portrait is of
 # Example
 If you want to use Mercia, and have her shout "Healing aura!" with her dialogue box, you would write the `mercia_healingaura` shout into the box as shown:
 
-<img src="https://github.com/Tarquinous/wg-expanded-editor-3/wiki/images/dialogue-with-shout.png" width="556"/>
+<img src="https://github.com/Tarquinous/wg-expanded-editor-3/wiki/images/dialogue-with-shout_example.png" width="556"/>
 
 # Available shouts
 ## Mercia
