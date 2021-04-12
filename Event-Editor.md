@@ -1,5 +1,28 @@
 This page documents the tools unlocked for the Event Editor through the mod.
 
+#### Table of Contents
+- [Actions](#actions)
+    + [Campaign: Add Cutscene](#campaign--add-cutscene)
+    + [Dev: Add UI Tutorial](#dev--add-ui-tutorial)
+    + [Dev: Force Action](#dev--force-action)
+    + [Dev: Force Tutoral](#dev--force-tutoral)
+    + [Dev: Play Credits](#dev--play-credits)
+    + [Dev: Play Groove Cutscene](#dev--play-groove-cutscene)
+    + [Dev: Queue Force action](#dev--queue-force-action)
+    + [Dev: Queue Force Tutorial](#dev--queue-force-tutorial)
+    + [Dev: Set Conditional Location Highlight](#dev--set-conditional-location-highlight)
+    + [Dev: Set Match Seed](#dev--set-match-seed)
+    + [Dev: Show Message](#dev--show-message)
+    + [Player: Reveal Fog of War](#player--reveal-fog-of-war)
+    + [UI: Show Dialogue Box (with Shout)](#ui--show-dialogue-box--with-shout-)
+- [Conditions](#conditions)
+    + [Dev: Number of Stars](#dev--number-of-stars)
+    + [Dev: Number of Stars after victory](#dev--number-of-stars-after-victory)
+- [Misc.](#misc)
+    + [Units](#units)
+    + [Dialogue Portraits](#dialogue-portraits)
+    + [Location Highlight](#location-highlight)
+
 # Actions
 ### Campaign: Add Cutscene
 
