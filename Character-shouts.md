@@ -1193,7 +1193,30 @@ All generic commanders can utilise shouts for the Cavalry class, comprised entir
 * Villager
 
 The shouts include:
-
+      soldier_shout1
+      soldier_shout2
+      soldier_shout3
+      soldier_shout4
+      soldier_shout5
+      soldier_shout6
+      soldier_shout7
+      soldier_shout8
+      soldier_shout9
+      soldier_hit1
+      soldier_hit2
+      soldier_hit3
+      soldier_hit4
+      soldier_hit5
+      knight_shout1
+      knight_shout2
+      knight_shout3
+      knight_shout4
+      knight_shout5
+      knight_shout6
+      soldier_blue_shout1
+      soldier_blue_shout2
+      undead_shout1
+      undead_shout2
       soldier_green_shout1
       soldier_green_shout2
       soldier_green_shout3
@@ -1203,10 +1226,16 @@ The shouts include:
       soldier_green_hit1
       soldier_green_hit2
       soldier_green_hit3
-
-Technically, this also has the following shouts, but these provide no audio and are thus functionally useless.
-
-      knight_green_shout1
-      knight_green_shout2
-      knight_green_shout3
-      knight_green_shout4
+      soldier_yellow_shout1
+      soldier_yellow_shout2
+      soldier_yellow_shout3
+      soldier_yellow_shout4
+      soldier_yellow_shout5
+      soldier_yellow_hit1
+      soldier_yellow_hit2
+      soldier_yellow_hit3
+      soldier_yellow_hit4
+      villager_male_shout1
+      villager_male_shout2
+      merfolk_shout1
+      merfolk_shout2
