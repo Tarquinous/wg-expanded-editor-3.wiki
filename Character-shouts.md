@@ -32,7 +32,7 @@ For example, this means you may only use Sigrid's shouts when the portrait is of
     - [Felheim](#felheim)
     - [Heavensong](#heavensong)
     - [Floran](#floran)
-- [Commanders Without Shouts](#commanders_without_shouts)
+- [Commanders Without Shouts](#commanders-without-shouts)
 
 # Example
 If you want to use Mercia, and have her shout "Healing aura!" with her dialogue box, you would write the `mercia_healingaura` shout into the box as shown:
