@@ -28,10 +28,10 @@ For example, this means you may only use Sigrid's shouts when the portrait is of
   * [Errol (Solo)](#errol--solo-)
   * [Orla (Solo)](#orla--solo-)
   * [Generic Commanders](#generic-commanders)
-    - [Cherrystone](#character-shouts#cherrystone)
-    - [Felheim](#character-shouts#felheim)
-    - [Heavensong](#character-shouts#heavensong)
-    - [Floran](#character-shouts#floran)
+    - [Cherrystone](#cherrystone)
+    - [Felheim](#felheim)
+    - [Heavensong](#heavensong)
+    - [Floran](#floran)
 
 # Example
 If you want to use Mercia, and have her shout "Healing aura!" with her dialogue box, you would write the `mercia_healingaura` shout into the box as shown:
