@@ -1,0 +1,11 @@
+This page serves as a simple reference chart for comparing the expanded editor options. The mods are fundamentally different based on our own work design and the limitations of the mod tools, so this should help users decide on their preference.
+
+Please note that both mods are fully compatible alongside Unicarn's other editor mods inclding [Expanded Terrain](https://www.nexusmods.com/wargroove/mods/13) and [Expanded Audio](https://www.nexusmods.com/wargroove/mods/26). Some of their features are provided in my mod, but do check those out as well :)
+
+|    | Expanded Editor 3<br>*By Tarquin* | Expanded Editor<br>*By Unicarn* |
+|:---|:----------------------------------|:--------------------------------|
+|Modpacker used|**Official**<br>- Developer supported<br>- Improved security<br>- Limited modding tools<br>- Supported in-game without extra installations|**Unofficial**<br>- Deprecated<br>- Zero security<br>- Expansive modding tools<br>- Requires third-party software installations (incl. Java 11 to run)|
+|Unique features|- Can be Enabled/Disabled from within the editor<br>- Custom UI text and icons for better usability<br>- All-in-one editor mod<br>- Reduced useless options (e.g. identical or crashes)|- Always active, never needs to be enabled on new maps|
+|Unique editor tools|**- Additional terrain options**<br>-- Volcano<br>-- terrain<br>**- Additional music options**<br>-- Ambient sounds as map and cutscene songs|**- Map Properties menu in Campaign Editor, providing:**<br>-- Import maps into Campaign<br>-- Export maps from Campaigns to map files<br>-- Stars requirement to enter map<br>**- Map Properties menu in Map Editor, providing:**<br>-- Screen Filters<br>**- More number options:**<br>-- Player starting gold adjusted in increments of 10<br>-- Player starting gold can be negative|
+|Mod compatibility|- Fully compatible alongside Unofficial Modpacker mods<br>- May encounter conflicts when editing a modded map|- May be incompatible with other Unofficial Modpacker mods<br>- Fully compatible alongside Official Modpacker mods
+|Distribution|- Source code available<br>- Github|- Nexusmods|
