@@ -29,7 +29,6 @@ For example, this means you may only use Sigrid's shouts when the portrait is of
   * [Orla (Solo)](#orla--solo-)
   * [Generic Commanders](#generic-commanders)
 
-
 # Example
 If you want to use Mercia, and have her shout "Healing aura!" with her dialogue box, you would write the `mercia_healingaura` shout into the box as shown:
 
@@ -1180,7 +1179,10 @@ If you want to use Mercia, and have her shout "Healing aura!" with her dialogue 
       twins_laugh
       twins_wondertwinpowers
 ## Generic Commanders
-All generic commanders can utilise shouts for the Cavalry class, which includes voicelines for many unit types across each faction. This includes:
+All generic commanders can utilise shouts for the Cavalry class, which includes voicelines for many unit types across each faction. This is affected bt the faction type of the generic commander.
+
+### Cherrystone / Outlaws
+This includes:
 
 * Cherrystone
 * Felheim
@@ -1188,7 +1190,6 @@ All generic commanders can utilise shouts for the Cavalry class, which includes 
 * Heavensong
 * Outlaw
 * Soldiers
-* Soldiers 2
 * Thief
 * Villager
 
@@ -1240,3 +1241,39 @@ The shouts include:
       villager_male_shout2
       merfolk_shout1
       merfolk_shout2
+
+### Heavensong
+This includes:
+
+* Soldiers 2
+
+The shouts include: 
+
+      soldier_yellow_shout1
+      soldier_yellow_shout2
+      soldier_yellow_shout3
+      soldier_yellow_shout4
+      soldier_yellow_shout5
+      soldier_yellow_hit1
+      soldier_yellow_hit2
+      soldier_yellow_hit3
+      soldier_yellow_hit4
+      knight_shout1
+      knight_shout2
+      knight_shout3
+      knight_shout4
+      knight_shout5
+      knight_shout6
+      soldier_blue_shout1
+      soldier_blue_shout2
+      undead_shout1
+      undead_shout2
+      soldier_green_shout1
+      soldier_green_shout2
+      soldier_green_shout3
+      soldier_green_shout4
+      soldier_green_shout5
+      soldier_green_shout6
+      soldier_green_hit1
+      soldier_green_hit2
+      soldier_green_hit3
