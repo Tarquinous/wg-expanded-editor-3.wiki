@@ -24,10 +24,6 @@ This page documents the tools unlocked for the Event Editor through the mod.
     + [Location Highlight](#location-highlight)
 
 # Actions
-### Campaign: Add Cutscene
-
-_Placeholder_
-
 ### Dev: Add UI Tutorial
 
 ### Dev: Force Action
@@ -38,6 +34,8 @@ _Placeholder_
 
 ### Dev: Play Groove Cutscene
 Plays a full-screen banner animation of a character performing their Groove, similar to if they had actually activated their Groove. Note this will not actually perform any actions, it is purely a visual effect.
+
+<img src="https://github.com/Tarquinous/wg-expanded-editor-3/wiki/images/play-groove-cutscene_example.png" width="640"/>
 
 Not all Commanders have functioning text, in these cases instead showing `#MISSING#`. Of the playable Commanders, only Errol & Orla suffer this.
 
@@ -50,12 +48,10 @@ Some hidden Commanders (e.g. Villager) cause an error that returns the player to
 ### Dev: Set Conditional Location Highlight
 
 ### Dev: Set Match Seed
-[[images/set-match-seed.png]]
 
 This sets the seed for a match, pre-determining the RNG so long as actions taken are identical.
 
 ### Dev: Show Message
-[[images/show-message.png]]
 
 The input text will be output as plaintext to the game's 'console', a line-feed output on the bottom-right of the screen. Each message stays on-screen for several seconds. There is no text formatting available. Below is an example of how this output looks on-screen.
 
@@ -67,7 +63,6 @@ Inputting multiple lines will push old ones up, but they will always disappear a
 
 Currently has no effect.
 ### UI: Show Dialogue Box (with Shout)
-[[images/dialogue_with_shout.png]]
 
 This is an expanded version of `UI: Show Dialogue Box', adding a new text row for typing in audio dialogue to be played when the dialogue box appears.
 The text to type in refers to a 'shout' of the character to be played.
