@@ -9,7 +9,7 @@ If you want to use Mercia, and have her shout "Healing aura!" with her dialogue 
 
 <img src="https://github.com/Tarquinous/wg-expanded-editor-3/wiki/images/dialogue-with-shout.png" width="556"/>
 
-# Sound Files
+# Available shouts
 ## Mercia
 ## Emeric
 ## Caesar
@@ -122,4 +122,36 @@ If you want to use Mercia, and have her shout "Healing aura!" with her dialogue 
 ## Unlockable (E)
 ## Unlockable (DM)
 ## Unlockable (M)
-## Other
+## Errol (Solo)
+## Orla (Solo)
+## Generic Commanders
+All generic commanders can utilise shouts for the Cavalry class, comprised entirely of Floran sounds. This includes:
+
+* Cherrystone
+* Felheim
+* Floran
+* Heavensong
+* Outlaw
+* Soldiers
+* Soldiers 2
+* Thief
+* Villager
+
+The shouts include:
+
+      soldier_green_shout1
+      soldier_green_shout2
+      soldier_green_shout3
+      soldier_green_shout4
+      soldier_green_shout5
+      soldier_green_shout6
+      soldier_green_hit1
+      soldier_green_hit2
+      soldier_green_hit3
+
+Technically, this also has the following shouts, but these provide no audio and are thus functionally useless.
+
+      knight_green_shout1
+      knight_green_shout2
+      knight_green_shout3
+      knight_green_shout4
