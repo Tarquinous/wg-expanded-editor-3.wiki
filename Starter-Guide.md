@@ -1,7 +1,7 @@
 * [Frequently Asked Questions](#frequently-asked-uestions)
   * [Does disabling the mod remove any of my work?](#does-disabling-the-mod-remove-any-of-my-work)
 * [Troubleshooting and Problems](#troubleshooting-and-problems)
-  * [The mod isn't loading](#The-mod-isn't-loading)
+  * [The mod isn't loading](#The-mod-isnt-loading)
   * [My "Ambience" settings dropdown is empty](#my-ambience-settings-dropdown-is-empty)
   * [I got a crash from my map](#i-got-a-crash-from-my-map)
 
