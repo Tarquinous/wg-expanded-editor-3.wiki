@@ -12,7 +12,6 @@ This page documents the tools unlocked for the Event Editor through the mod.
     + [Dev: Set Conditional Location Highlight](#dev--set-conditional-location-highlight)
     + [Dev: Set Match Seed](#dev--set-match-seed)
     + [Dev: Show Message](#dev--show-message)
-    + [Player: Reveal Fog of War](#player--reveal-fog-of-war)
     + [UI: Show Dialogue Box (with Shout)](#ui--show-dialogue-box--with-shout-)
 - [Conditions](#conditions)
     + [Dev: Number of Stars](#dev--number-of-stars)
@@ -57,9 +56,6 @@ The input text will be output as plaintext to the game's 'console', a line-feed 
 
 Inputting multiple lines will push old ones up, but they will always disappear after a set time.
 
-### Player: Reveal Fog of War
-
-Currently has no effect.
 ### UI: Show Dialogue Box (with Shout)
 
 This is an expanded version of `UI: Show Dialogue Box', adding a new text row for typing in audio dialogue to be played when the dialogue box appears.
