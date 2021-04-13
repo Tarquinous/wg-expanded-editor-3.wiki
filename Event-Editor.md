@@ -16,7 +16,6 @@ This page documents the tools unlocked for the Event Editor through the mod.
     + [UI: Show Dialogue Box (with Shout)](#ui--show-dialogue-box--with-shout-)
 - [Conditions](#conditions)
     + [Dev: Number of Stars](#dev--number-of-stars)
-    + [Dev: Number of Stars after victory](#dev--number-of-stars-after-victory)
 - [Misc.](#misc)
     + [Units](#units)
     + [Dialogue Portraits](#dialogue-portraits)
