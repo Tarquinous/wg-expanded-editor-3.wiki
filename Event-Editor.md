@@ -80,12 +80,6 @@ Checks the player's collected Stars against an integer value.
 
 Stars are collected from official stages in Campaign, Arcade, and Puzzle modes. They cannot be awarded in custom content, so this will always refer to their progress in other areas of the game.
 
-### Dev: Number of Stars after victory
-
-Checks the player's collected Stars against an integer value, including any Stars they would earn if they completed the mission on the current turn.
-
-Because custom stages cannot award stars without the use of mods, this is unlikely to have any functional difference from the `Dev: Number of Stars` condition.
-
 # Misc.
 
 ### Units
