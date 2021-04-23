@@ -1,9 +1,23 @@
+* [Getting Started](#getting-started)
 * [Frequently Asked Questions](#frequently-asked-uestions)
   * [Does disabling the mod remove any of my work?](#does-disabling-the-mod-remove-any-of-my-work)
 * [Troubleshooting and Problems](#troubleshooting-and-problems)
   * [The mod isn't loading](#The-mod-isnt-loading)
   * [My "Ambience" settings dropdown is empty](#my-ambience-settings-dropdown-is-empty)
   * [I got a crash from my map](#i-got-a-crash-from-my-map)
+
+# Getting Started
+Once you've installed the mod, the first step is to edit a map of your choosing, or make a new map!
+
+In the Map Editor, bring up the menu and select "Mods".
+
+You should see a mod titled "Expanded Editor". Click the switch to set it to Green, then select "Save and Reload Map".<br>*Note: The "Add to Mod" button will do nothing useful, as this is for installing a map to the mod itself.*
+
+You should now have access to all of the unlocked tools. To try it out, open the Units tab and you should see several new options appear. Try it out, place down the Vine unit onto the map.
+
+When you're happy with your map, and wish to upload it, simply go back to the Mods menu, disable Expanded Editor, and select "Save and Reload Map". None of your work will be lost!
+
+
 
 # Frequently Asked Questions
 
