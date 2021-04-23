@@ -7,6 +7,6 @@ _It's currently super incomplete. Maybe check back later when it has more conten
 ![Wargroove Turtle](https://wargroovewiki.com/mediawiki/images/8/8c/Turtle_Map_Sprite.png)
 
 ### Navigation
-||Unlocked tools|About|Technical pages|
+|Unlocked tools|About|Technical pages|
 |---|---|---|
 |[Event Editor](Event-Editor)<br>[Map Editor](Map-Editor)<br>[Cutscene Editor](Cutscene-Editor)|[Starter Guide](Starter-Guide)<br>[Editor Comparisons](Editor-Comparisons)|[Unused Tools](Unused-Tools)<br>[Unstable Tools](Unstable-Tools)<br>[Character-Shouts](Character-Shouts)|
