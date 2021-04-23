@@ -11,15 +11,15 @@ Once you've installed the mod, the first step is to edit a map of your choosing,
 
 In the Map Editor, bring up the menu and select "Mods".
 
-<img src="https://github.com/Tarquinous/wg-expanded-editor-3/wiki/images/starter-guide/mods_menu.png" width="156"/>
+<img src="https://github.com/Tarquinous/wg-expanded-editor-3/wiki/images/starter-guide/mods_menu.png" width="312"/>
 
 You should see a mod titled "Expanded Editor". Click the switch to set it to Green, then select "Save and Reload Map".<br>*Note: The "Add to Mod" button will do nothing useful, as this is for installing a map to the mod itself.*
 
-<img src="https://github.com/Tarquinous/wg-expanded-editor-3/wiki/images/starter-guide/enable_mod.png" width="306"/>
+<img src="https://github.com/Tarquinous/wg-expanded-editor-3/wiki/images/starter-guide/enable_mod.png" width="612"/>
 
 You should now have access to all of the unlocked tools. To try it out, open the Units tab and you should see several new options appear. Try it out, place down the Vine unit onto the map.
 
-<img src="https://github.com/Tarquinous/wg-expanded-editor-3/wiki/images/starter-guide/unit_palette.png" width="114"/>
+<img src="https://github.com/Tarquinous/wg-expanded-editor-3/wiki/images/starter-guide/unit_palette.png" width="228"/>
 
 When you're happy with your map, and wish to upload it, simply go back to the Mods menu, disable Expanded Editor, and select "Save and Reload Map". None of your work will be lost!
 
