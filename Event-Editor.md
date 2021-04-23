@@ -69,6 +69,8 @@ Only works on Campaigns.
 
 Sets the game credits to play after the map is completed and the player returns to map select. The action can be set at any time, it will always play after the Victory screen.
 
+<img src="https://github.com/Tarquinous/wg-expanded-editor-3/wiki/images/credits_example.png" width="671"/>
+
 *Note: this will cause a visual glitch. It is recommended to also set at a `Campaign: Add Cutscene` action, to add a cutscene to play after the map is complete, and transition smoothly into the Credits sequence.*
 
 ## Dev: Play Groove Cutscene
