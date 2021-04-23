@@ -135,11 +135,11 @@ Stars are collected from official stages in Campaign, Arcade, and Puzzle modes. 
 
 # Misc.
 
-### Units
+## Units
 
-### Dialogue Portraits
+## Dialogue Portraits
 
-### Location Highlight
+## Location Highlight
 
 ## UI Tutorials
 UI Tutorials a pre-programmed scripts that take advantage of the game's UI in a way that can't be done using map events. These are used extensively in the Prologue and Act 1 of the Main Campaign. While most tutorials are highly specific to characters and units, a few have some generic utilities. such as `Select Target`.
