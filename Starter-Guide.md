@@ -51,3 +51,4 @@ In all likelihood you got a "Halley" error and was sent to the Main Menu. Chance
 
 In theory I could fix this error within the mod, but then you wouldn't spot the issue when you're making the map, as this will persist and affect unmodded players.
 
+If this isn't the cause of the problem. Please contact me and let me know!
